@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22 16:04:09",
+  "timestamp": "2026-12-22 16:41:53",
   "rows": [
     {
       "symbol": "ADANIENT",
@@ -421,14 +421,14 @@
       "symbol": "NESTLEIND",
       "open": 1311,
       "prev_close": 1310,
-      "ltp": 1308.3,
+      "ltp": 1310,
       "day_high": 1317.1,
       "day_low": 1293.5,
       "gap_pct": 0.08,
-      "from_open_pct": -0.21,
-      "change_pct": -0.13,
-      "pos_in_range": 62.7,
-      "score": -0.42500000000000016
+      "from_open_pct": -0.08,
+      "change_pct": 0.0,
+      "pos_in_range": 69.9,
+      "score": -0.9150000000000004
     },
     {
       "symbol": "ONGC",
