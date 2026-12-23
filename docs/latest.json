@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23 16:05:27",
+  "timestamp": "2026-12-23 16:46:46",
   "rows": [
     {
       "symbol": "ADANIENT",
@@ -122,14 +122,14 @@
       "symbol": "BHARTIARTL",
       "open": 1990.1,
       "prev_close": 1990,
-      "ltp": 1989,
+      "ltp": 1990,
       "day_high": 1992.8,
       "day_low": 1971.7,
       "gap_pct": 0.01,
-      "from_open_pct": -0.06,
-      "change_pct": -0.05,
-      "pos_in_range": 82.0,
-      "score": -1.54
+      "from_open_pct": -0.01,
+      "change_pct": 0.0,
+      "pos_in_range": 86.7,
+      "score": -1.8250000000000002
     },
     {
       "symbol": "CIPLA",
@@ -460,14 +460,13 @@
       "symbol": "RELIANCE",
       "open": 1235,
       "prev_close": 1235,
-      "ltp": 1230,
+      "ltp": 1235,
       "day_high": 1235.8,
       "day_low": 1223.4,
       "gap_pct": 0.0,
-      "from_open_pct": -0.4,
-      "change_pct": -0.4,
-      "pos_in_range": 53.2,
-      "score": 0.23999999999999988
+      "from_open_pct": 0.0,
+      "change_pct": 0.0,
+      "pos_in_range": 93.5
     },
     {
       "symbol": "SBILIFE",
